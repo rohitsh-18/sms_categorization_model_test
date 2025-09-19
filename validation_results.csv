@@ -1,0 +1,24 @@
+sms_id,sms_text,assigned_level1,assigned_level2,predicted_level1,predicted_level2,confidence,level1_correct,level2_correct,overall_correct
+0,"Hey, can we schedule a meeting for tomorrow at 2 PM?",Personal,Meeting,Personal,Meeting,0.18181818181818182,True,True,True
+1,Let's have a coffee discussion about the project,Personal,Meeting,Personal,Meeting,0.25,True,True,True
+2,Conference call at 3 PM today,Personal,Meeting,Personal,Meeting,0.3333333333333333,True,True,True
+3,"I love you so much, honey",Personal,Romantic,Personal,Romantic,0.3333333333333333,True,True,True
+4,"Happy anniversary, my dear",Personal,Romantic,Personal,Romantic,0.5,True,True,True
+5,"Miss you, can't wait to see you",Personal,Romantic,Personal,Romantic,0.14285714285714285,True,True,True
+6,"Hey, what's up?",Personal,Direct message number to number,Personal,Direct message number to number,0.3333333333333333,True,True,True
+7,How are you doing?,Personal,Direct message number to number,Personal,Direct message number to number,0.25,True,True,True
+8,Just checking in,Personal,Direct message number to number,Personal,Direct message number to number,0.3333333333333333,True,True,True
+9,Special offer! 50% off on all items,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.2857142857142857,True,True,True
+10,New product launch - limited time deal,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.5714285714285714,True,True,True
+11,Free trial for premium membership,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.4,True,True,True
+12,Your payment of $100 has been processed,Transactional,Financial,Transactional,Financial,0.14285714285714285,True,True,True
+13,"Account balance: $1,250.50",Transactional,Financial,Transactional,Financial,0.6666666666666666,True,True,True
+14,Transaction failed - insufficient funds,Transactional,Financial,Transactional,Financial,0.2,True,True,True
+15,Your OTP is 123456,Transactional,OTP,Transactional,OTP,0.25,True,True,True
+16,Verification code: 789012,Transactional,OTP,Transactional,OTP,0.3333333333333333,True,True,True
+17,Security code for login: 456789,Transactional,OTP,Transactional,OTP,0.4,True,True,True
+18,Doctor appointment scheduled for next week,Transactional,Health care related,Personal,Meeting,0.3333333333333333,False,False,False
+19,Lab test results are ready,Transactional,Health care related,Transactional,Health care related,0.4,True,True,True
+20,Prescription refill reminder,Transactional,Health care related,Transactional,Health care related,0.3333333333333333,True,True,True
+21,Random text with no clear category,Personal,Direct message number to number,Personal,Direct message number to number,0.16666666666666666,True,True,True
+22,,Unknown,Unknown,Unknown,Unknown,0.0,True,True,True

@@ -1,0 +1,22 @@
+================================================================================
+SMS CATEGORY VALIDATION REPORT
+================================================================================
+
+OVERALL STATISTICS:
+Total SMS messages: 23
+Level 1 Accuracy: 95.65%
+Level 2 Accuracy: 95.65%
+Overall Accuracy: 95.65%
+
+CATEGORY-WISE ACCURACY:
+Personal: 100.00%
+Promotional: 100.00%
+Transactional: 88.89%
+Unknown: 100.00%
+
+INCORRECT PREDICTIONS (First 10):
+
+1. SMS: Doctor appointment scheduled for next week
+   Assigned: Transactional -> Health care related
+   Predicted: Personal -> Meeting
+   Confidence: 0.33

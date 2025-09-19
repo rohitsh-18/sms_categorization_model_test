@@ -1,0 +1,24 @@
+sms_id,sms_text,true_level1,true_level2,kw_pred_l1,kw_pred_l2,kw_confidence,ml_pred_l1,ml_pred_l2,ml_confidence,kw_correct,ml_correct,methods_agree
+0,"Hey, can we schedule a meeting for tomorrow at 2 PM?",Personal,Meeting,Personal,Meeting,0.18181818181818182,Personal,Unknown,0.7691973008961465,True,True,True
+1,Let's have a coffee discussion about the project,Personal,Meeting,Personal,Meeting,0.25,Personal,Unknown,0.6995816898143431,True,True,True
+2,Conference call at 3 PM today,Personal,Meeting,Personal,Meeting,0.3333333333333333,Personal,Unknown,0.7379273087786666,True,True,True
+3,"I love you so much, honey",Personal,Romantic,Personal,Romantic,0.3333333333333333,Personal,Unknown,0.7133694305662551,True,True,True
+4,"Happy anniversary, my dear",Personal,Romantic,Personal,Romantic,0.5,Personal,Unknown,0.7152104530524506,True,True,True
+5,"Miss you, can't wait to see you",Personal,Romantic,Personal,Direct message number to number,0.2857142857142857,Personal,Unknown,0.7200360972329217,True,True,True
+6,"Hey, what's up?",Personal,Direct message number to number,Personal,Direct message number to number,0.3333333333333333,Personal,Unknown,0.7292810682309537,True,True,True
+7,How are you doing?,Personal,Direct message number to number,Personal,Direct message number to number,0.25,Personal,Unknown,0.7126707019531376,True,True,True
+8,Just checking in,Personal,Direct message number to number,Personal,Direct message number to number,0.3333333333333333,Personal,Unknown,0.7167027638995885,True,True,True
+9,Special offer! 50% off on all items,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.2857142857142857,Transactional,Unknown,0.3588758787136228,True,False,False
+10,New product launch - limited time deal,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.5714285714285714,Personal,Unknown,0.3575229101648902,True,False,False
+11,Free trial for premium membership,Promotional,All Promotional Messages,Promotional,All Promotional Messages,0.4,Personal,Unknown,0.3620420620112129,True,False,False
+12,Your payment of $100 has been processed,Transactional,Financial,Personal,Direct message number to number,0.14285714285714285,Transactional,Unknown,0.6125169464491678,False,True,False
+13,"Account balance: $1,250.50",Transactional,Financial,Transactional,Financial,0.6666666666666666,Transactional,Unknown,0.6051539005190691,True,True,True
+14,Transaction failed - insufficient funds,Transactional,Financial,Transactional,Financial,0.2,Transactional,Unknown,0.610043927355043,True,True,True
+15,Your OTP is 123456,Transactional,OTP,Personal,Direct message number to number,0.25,Transactional,Unknown,0.6275333923799595,False,True,False
+16,Verification code: 789012,Transactional,OTP,Transactional,OTP,0.3333333333333333,Transactional,Unknown,0.645509007133562,True,True,True
+17,Security code for login: 456789,Transactional,OTP,Transactional,OTP,0.4,Transactional,Unknown,0.6766179552355345,True,True,True
+18,Doctor appointment scheduled for next week,Transactional,Health care related,Personal,Meeting,0.3333333333333333,Transactional,Unknown,0.6367105940217096,False,True,False
+19,Lab test results are ready,Transactional,Health care related,Transactional,Health care related,0.4,Transactional,Unknown,0.6333772606883762,True,True,True
+20,Prescription refill reminder,Transactional,Health care related,Transactional,Health care related,0.3333333333333333,Transactional,Unknown,0.6225169464491678,True,True,True
+21,Random text with no clear category,Personal,Direct message number to number,Personal,Direct message number to number,0.16666666666666666,Personal,Unknown,0.6929150231476764,True,True,True
+22,,Unknown,Unknown,Unknown,Unknown,0.0,Personal,Unknown,0.5562248665869548,True,False,False
