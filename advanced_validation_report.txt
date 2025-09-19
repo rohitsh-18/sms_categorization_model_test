@@ -1,0 +1,31 @@
+====================================================================================================
+ADVANCED SMS CATEGORY VALIDATION REPORT
+====================================================================================================
+
+OVERALL STATISTICS:
+Total SMS messages: 23
+
+KEYWORD-BASED VALIDATION:
+Level 1 Accuracy: 86.96%
+Level 2 Accuracy: 82.61%
+Overall Accuracy: 82.61%
+
+MACHINE LEARNING VALIDATION:
+Level 1 Accuracy: 82.61%
+Level 2 Accuracy: 4.35%
+Overall Accuracy: 0.00%
+
+METHOD COMPARISON:
+Agreement Rate: 69.57%
+Keyword Better: 4 cases
+ML Better: 3 cases
+
+STATISTICAL ANALYSIS:
+Average Keyword Confidence: 0.317
+Average ML Confidence: 0.631
+High Confidence Incorrect (Keyword): 0
+High Confidence Incorrect (ML): 1
+
+RECOMMENDATIONS:
+- Keyword-based approach performs better for this dataset
+- Low agreement between methods suggests need for more training data
